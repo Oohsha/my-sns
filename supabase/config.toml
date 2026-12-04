@@ -1,0 +1,26 @@
+project_id = "my-sns"
+
+[api]
+enabled = true
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/api/auth/callback"]
+minimum_password_length = 8
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[storage]
+enabled = true
+file_size_limit = "4MB"
+
+[auth.email.template.confirmation]
+subject = "My SNS 이메일 확인"
+content_path = "./supabase/templates/confirmation.html"
